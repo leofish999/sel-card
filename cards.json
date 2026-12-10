@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "R01",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "焦慮",
+      "en": "Anxiety"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「焦慮」。",
+      "en": "In classes, relationships, or dorm life, you may have felt anxiety."
+    },
+    "question": {
+      "zh": "當「焦慮」出現時，我最需要的是什麼？",
+      "en": "When I feel anxiety, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R02",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "煩躁",
+      "en": "Irritation"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「煩躁」。",
+      "en": "In classes, relationships, or dorm life, you may have felt irritation."
+    },
+    "question": {
+      "zh": "當「煩躁」出現時，我最需要的是什麼？",
+      "en": "When I feel irritation, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R03",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "憤怒",
+      "en": "Anger"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「憤怒」。",
+      "en": "In classes, relationships, or dorm life, you may have felt anger."
+    },
+    "question": {
+      "zh": "當「憤怒」出現時，我最需要的是什麼？",
+      "en": "When I feel anger, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R04",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "緊張",
+      "en": "Nervousness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「緊張」。",
+      "en": "In classes, relationships, or dorm life, you may have felt nervousness."
+    },
+    "question": {
+      "zh": "當「緊張」出現時，我最需要的是什麼？",
+      "en": "When I feel nervousness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R05",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "慌張",
+      "en": "Panic"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「慌張」。",
+      "en": "In classes, relationships, or dorm life, you may have felt panic."
+    },
+    "question": {
+      "zh": "當「慌張」出現時，我最需要的是什麼？",
+      "en": "When I feel panic, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R06",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "挫折",
+      "en": "Frustration"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「挫折」。",
+      "en": "In classes, relationships, or dorm life, you may have felt frustration."
+    },
+    "question": {
+      "zh": "當「挫折」出現時，我最需要的是什麼？",
+      "en": "When I feel frustration, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R07",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "委屈",
+      "en": "Feeling Wronged"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「委屈」。",
+      "en": "In classes, relationships, or dorm life, you may have felt feeling wronged."
+    },
+    "question": {
+      "zh": "當「委屈」出現時，我最需要的是什麼？",
+      "en": "When I feel feeling wronged, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R08",
+    "type": "reflection",
+    "group": {
+      "zh": "風雨",
+      "en": "Storm"
+    },
+    "tone": "#A77B66",
+    "symbol": "☁",
+    "title": {
+      "zh": "嫉羨",
+      "en": "Envy"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「嫉羨」。",
+      "en": "In classes, relationships, or dorm life, you may have felt envy."
+    },
+    "question": {
+      "zh": "當「嫉羨」出現時，我最需要的是什麼？",
+      "en": "When I feel envy, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R09",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "興奮",
+      "en": "Excitement"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「興奮」。",
+      "en": "In classes, relationships, or dorm life, you may have felt excitement."
+    },
+    "question": {
+      "zh": "當「興奮」出現時，我最需要的是什麼？",
+      "en": "When I feel excitement, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R10",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "期待",
+      "en": "Anticipation"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「期待」。",
+      "en": "In classes, relationships, or dorm life, you may have felt anticipation."
+    },
+    "question": {
+      "zh": "當「期待」出現時，我最需要的是什麼？",
+      "en": "When I feel anticipation, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R11",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "雀躍",
+      "en": "Joy"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「雀躍」。",
+      "en": "In classes, relationships, or dorm life, you may have felt joy."
+    },
+    "question": {
+      "zh": "當「雀躍」出現時，我最需要的是什麼？",
+      "en": "When I feel joy, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R12",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "自豪",
+      "en": "Pride"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「自豪」。",
+      "en": "In classes, relationships, or dorm life, you may have felt pride."
+    },
+    "question": {
+      "zh": "當「自豪」出現時，我最需要的是什麼？",
+      "en": "When I feel pride, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R13",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "振奮",
+      "en": "Encouragement"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「振奮」。",
+      "en": "In classes, relationships, or dorm life, you may have felt encouragement."
+    },
+    "question": {
+      "zh": "當「振奮」出現時，我最需要的是什麼？",
+      "en": "When I feel encouragement, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R14",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "好奇",
+      "en": "Curiosity"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「好奇」。",
+      "en": "In classes, relationships, or dorm life, you may have felt curiosity."
+    },
+    "question": {
+      "zh": "當「好奇」出現時，我最需要的是什麼？",
+      "en": "When I feel curiosity, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R15",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "熱情",
+      "en": "Enthusiasm"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「熱情」。",
+      "en": "In classes, relationships, or dorm life, you may have felt enthusiasm."
+    },
+    "question": {
+      "zh": "當「熱情」出現時，我最需要的是什麼？",
+      "en": "When I feel enthusiasm, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R16",
+    "type": "reflection",
+    "group": {
+      "zh": "晨光",
+      "en": "Dawn"
+    },
+    "tone": "#D6B268",
+    "symbol": "☀",
+    "title": {
+      "zh": "驚喜",
+      "en": "Delight"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「驚喜」。",
+      "en": "In classes, relationships, or dorm life, you may have felt delight."
+    },
+    "question": {
+      "zh": "當「驚喜」出現時，我最需要的是什麼？",
+      "en": "When I feel delight, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R17",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "難過",
+      "en": "Sadness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「難過」。",
+      "en": "In classes, relationships, or dorm life, you may have felt sadness."
+    },
+    "question": {
+      "zh": "當「難過」出現時，我最需要的是什麼？",
+      "en": "When I feel sadness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R18",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "孤單",
+      "en": "Loneliness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「孤單」。",
+      "en": "In classes, relationships, or dorm life, you may have felt loneliness."
+    },
+    "question": {
+      "zh": "當「孤單」出現時，我最需要的是什麼？",
+      "en": "When I feel loneliness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R19",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "失落",
+      "en": "Disappointment"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「失落」。",
+      "en": "In classes, relationships, or dorm life, you may have felt disappointment."
+    },
+    "question": {
+      "zh": "當「失落」出現時，我最需要的是什麼？",
+      "en": "When I feel disappointment, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R20",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "無力",
+      "en": "Powerlessness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「無力」。",
+      "en": "In classes, relationships, or dorm life, you may have felt powerlessness."
+    },
+    "question": {
+      "zh": "當「無力」出現時，我最需要的是什麼？",
+      "en": "When I feel powerlessness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R21",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "疲憊",
+      "en": "Exhaustion"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「疲憊」。",
+      "en": "In classes, relationships, or dorm life, you may have felt exhaustion."
+    },
+    "question": {
+      "zh": "當「疲憊」出現時，我最需要的是什麼？",
+      "en": "When I feel exhaustion, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R22",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "沮喪",
+      "en": "Discouragement"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「沮喪」。",
+      "en": "In classes, relationships, or dorm life, you may have felt discouragement."
+    },
+    "question": {
+      "zh": "當「沮喪」出現時，我最需要的是什麼？",
+      "en": "When I feel discouragement, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R23",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "空虛",
+      "en": "Emptiness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「空虛」。",
+      "en": "In classes, relationships, or dorm life, you may have felt emptiness."
+    },
+    "question": {
+      "zh": "當「空虛」出現時，我最需要的是什麼？",
+      "en": "When I feel emptiness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R24",
+    "type": "reflection",
+    "group": {
+      "zh": "霧夜",
+      "en": "Misty Night"
+    },
+    "tone": "#8399B5",
+    "symbol": "☾",
+    "title": {
+      "zh": "無助",
+      "en": "Helplessness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「無助」。",
+      "en": "In classes, relationships, or dorm life, you may have felt helplessness."
+    },
+    "question": {
+      "zh": "當「無助」出現時，我最需要的是什麼？",
+      "en": "When I feel helplessness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R25",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "平靜",
+      "en": "Calm"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「平靜」。",
+      "en": "In classes, relationships, or dorm life, you may have felt calm."
+    },
+    "question": {
+      "zh": "當「平靜」出現時，我最需要的是什麼？",
+      "en": "When I feel calm, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R26",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "安心",
+      "en": "Security"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「安心」。",
+      "en": "In classes, relationships, or dorm life, you may have felt security."
+    },
+    "question": {
+      "zh": "當「安心」出現時，我最需要的是什麼？",
+      "en": "When I feel security, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R27",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "滿足",
+      "en": "Contentment"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「滿足」。",
+      "en": "In classes, relationships, or dorm life, you may have felt contentment."
+    },
+    "question": {
+      "zh": "當「滿足」出現時，我最需要的是什麼？",
+      "en": "When I feel contentment, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R28",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "放鬆",
+      "en": "Relaxation"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「放鬆」。",
+      "en": "In classes, relationships, or dorm life, you may have felt relaxation."
+    },
+    "question": {
+      "zh": "當「放鬆」出現時，我最需要的是什麼？",
+      "en": "When I feel relaxation, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R29",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "踏實",
+      "en": "Groundedness"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「踏實」。",
+      "en": "In classes, relationships, or dorm life, you may have felt groundedness."
+    },
+    "question": {
+      "zh": "當「踏實」出現時，我最需要的是什麼？",
+      "en": "When I feel groundedness, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R30",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "舒適",
+      "en": "Comfort"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「舒適」。",
+      "en": "In classes, relationships, or dorm life, you may have felt comfort."
+    },
+    "question": {
+      "zh": "當「舒適」出現時，我最需要的是什麼？",
+      "en": "When I feel comfort, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R31",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "感激",
+      "en": "Gratitude"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「感激」。",
+      "en": "In classes, relationships, or dorm life, you may have felt gratitude."
+    },
+    "question": {
+      "zh": "當「感激」出現時，我最需要的是什麼？",
+      "en": "When I feel gratitude, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "R32",
+    "type": "reflection",
+    "group": {
+      "zh": "靜水",
+      "en": "Still Water"
+    },
+    "tone": "#85A793",
+    "symbol": "〰",
+    "title": {
+      "zh": "釋然",
+      "en": "Relief"
+    },
+    "front": {
+      "zh": "此刻的感受，值得被看見。",
+      "en": "This feeling deserves to be noticed."
+    },
+    "scenario": {
+      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「釋然」。",
+      "en": "In classes, relationships, or dorm life, you may have felt relief."
+    },
+    "question": {
+      "zh": "當「釋然」出現時，我最需要的是什麼？",
+      "en": "When I feel relief, what do I need most?"
+    },
+    "closing": {
+      "zh": "不必急著改變，先陪自己待一會兒。",
+      "en": "You do not have to change it right away. Stay with yourself for a moment."
+    }
+  },
+  {
+    "id": "A01",
+    "type": "action",
+    "group": {
+      "zh": "聽潮",
+      "en": "Listen Within"
+    },
+    "tone": "#8399B5",
+    "symbol": "◌",
+    "title": {
+      "zh": "呼吸之間",
+      "en": "Between Breaths"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "慢慢吸氣、吐氣三次，感受呼吸的節奏。",
+      "en": "Breathe in and out slowly three times. Notice the rhythm."
+    }
+  },
+  {
+    "id": "A02",
+    "type": "action",
+    "group": {
+      "zh": "聽潮",
+      "en": "Listen Within"
+    },
+    "tone": "#8399B5",
+    "symbol": "◌",
+    "title": {
+      "zh": "五感拾光",
+      "en": "Five Senses"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "找出你看見、聽見、觸碰到的事物，回到當下。",
+      "en": "Notice something you can see, hear, and touch. Return to the present."
+    }
+  },
+  {
+    "id": "A03",
+    "type": "action",
+    "group": {
+      "zh": "聽潮",
+      "en": "Listen Within"
+    },
+    "tone": "#8399B5",
+    "symbol": "◌",
+    "title": {
+      "zh": "身體來信",
+      "en": "A Message from Your Body"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "留意肩膀、下顎和雙手，問問身體想說什麼。",
+      "en": "Notice your shoulders, jaw, and hands. What might your body be telling you?"
+    }
+  },
+  {
+    "id": "A04",
+    "type": "action",
+    "group": {
+      "zh": "聽潮",
+      "en": "Listen Within"
+    },
+    "tone": "#8399B5",
+    "symbol": "◌",
+    "title": {
+      "zh": "一分鐘停泊",
+      "en": "One-Minute Pause"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "暫停一分鐘，不做任何需要完成的事。",
+      "en": "Pause for one minute without trying to complete anything."
+    }
+  },
+  {
+    "id": "A05",
+    "type": "action",
+    "group": {
+      "zh": "拾語",
+      "en": "Find Your Words"
+    },
+    "tone": "#A77B66",
+    "symbol": "✎",
+    "title": {
+      "zh": "為心命名",
+      "en": "Name the Feeling"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "試著用一個詞為此刻的心情命名。",
+      "en": "Choose one word to name how you feel right now."
+    }
+  },
+  {
+    "id": "A06",
+    "type": "action",
+    "group": {
+      "zh": "拾語",
+      "en": "Find Your Words"
+    },
+    "tone": "#A77B66",
+    "symbol": "✎",
+    "title": {
+      "zh": "未寄出的信",
+      "en": "The Unsent Letter"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "寫下想說卻還沒說出口的話，不必寄出。",
+      "en": "Write what you have not said. You do not have to send it."
+    }
+  },
+  {
+    "id": "A07",
+    "type": "action",
+    "group": {
+      "zh": "拾語",
+      "en": "Find Your Words"
+    },
+    "tone": "#A77B66",
+    "symbol": "✎",
+    "title": {
+      "zh": "需要的形狀",
+      "en": "Shape of a Need"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "寫下此刻的一個需要，不必急著解決。",
+      "en": "Write down one thing you need right now. You do not have to solve it yet."
+    }
+  },
+  {
+    "id": "A08",
+    "type": "action",
+    "group": {
+      "zh": "拾語",
+      "en": "Find Your Words"
+    },
+    "tone": "#A77B66",
+    "symbol": "✎",
+    "title": {
+      "zh": "留一點空白",
+      "en": "Leave Some Space"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "在今天的行程裡，留出五分鐘空白。",
+      "en": "Make five minutes of open space in your day."
+    }
+  },
+  {
+    "id": "A09",
+    "type": "action",
+    "group": {
+      "zh": "尋岸",
+      "en": "Find Your Shore"
+    },
+    "tone": "#85A793",
+    "symbol": "⌂",
+    "title": {
+      "zh": "一聲問候",
+      "en": "A Simple Hello"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "向一個想念的人傳送一句簡短問候。",
+      "en": "Send a short hello to someone you have been thinking about."
+    }
+  },
+  {
+    "id": "A10",
+    "type": "action",
+    "group": {
+      "zh": "尋岸",
+      "en": "Find Your Shore"
+    },
+    "tone": "#85A793",
+    "symbol": "⌂",
+    "title": {
+      "zh": "說出需要",
+      "en": "Speak Your Needs"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "練習用「我需要……」說出一件小事。",
+      "en": "Practice saying “I need…” about one small thing."
+    }
+  },
+  {
+    "id": "A11",
+    "type": "action",
+    "group": {
+      "zh": "尋岸",
+      "en": "Find Your Shore"
+    },
+    "tone": "#85A793",
+    "symbol": "⌂",
+    "title": {
+      "zh": "借一盞燈",
+      "en": "Borrow a Light"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "想想可以向誰尋求支持，試著傳出訊息。",
+      "en": "Think of someone who might support you, and consider reaching out."
+    }
+  },
+  {
+    "id": "A12",
+    "type": "action",
+    "group": {
+      "zh": "尋岸",
+      "en": "Find Your Shore"
+    },
+    "tone": "#85A793",
+    "symbol": "⌂",
+    "title": {
+      "zh": "溫柔的界線",
+      "en": "Gentle Boundaries"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "為自己設定一個溫柔而清楚的小界線。",
+      "en": "Set one kind, clear boundary for yourself."
+    }
+  },
+  {
+    "id": "A13",
+    "type": "action",
+    "group": {
+      "zh": "踏浪",
+      "en": "Take a Step"
+    },
+    "tone": "#D6B268",
+    "symbol": "✧",
+    "title": {
+      "zh": "走進風景",
+      "en": "Step into the Scenery"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "走到窗邊或戶外，觀察一處新的風景。",
+      "en": "Look outside or step outdoors. Notice something new in the scenery."
+    }
+  },
+  {
+    "id": "A14",
+    "type": "action",
+    "group": {
+      "zh": "踏浪",
+      "en": "Take a Step"
+    },
+    "tone": "#D6B268",
+    "symbol": "✧",
+    "title": {
+      "zh": "只做一件事",
+      "en": "Just One Thing"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "選一件五分鐘內能完成的小事，專心做完。",
+      "en": "Choose one task you can finish in five minutes. Focus on that one thing."
+    }
+  },
+  {
+    "id": "A15",
+    "type": "action",
+    "group": {
+      "zh": "踏浪",
+      "en": "Take a Step"
+    },
+    "tone": "#D6B268",
+    "symbol": "✧",
+    "title": {
+      "zh": "為自己留白",
+      "en": "Make Room for Yourself"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "允許自己暫時不安排下一件事。",
+      "en": "Give yourself permission not to plan the next thing yet."
+    }
+  },
+  {
+    "id": "A16",
+    "type": "action",
+    "group": {
+      "zh": "踏浪",
+      "en": "Take a Step"
+    },
+    "tone": "#D6B268",
+    "symbol": "✧",
+    "title": {
+      "zh": "收藏微光",
+      "en": "Collect Small Lights"
+    },
+    "front": {
+      "zh": "從一件小事開始，溫柔地照顧自己。",
+      "en": "Start small. Care for yourself gently."
+    },
+    "scenario": {
+      "zh": "如果此刻需要一點空間，可以試試這個方法。",
+      "en": "If you need a little room right now, try this gentle practice."
+    },
+    "question": {
+      "zh": "做完之後，我的身體或心情有什麼變化？",
+      "en": "What, if anything, changed in my body or mood afterward?"
+    },
+    "closing": {
+      "zh": "照顧自己，不只有一種方法。",
+      "en": "There is more than one way to care for yourself."
+    },
+    "steps": {
+      "zh": "記錄今天一件值得珍惜的小小瞬間。",
+      "en": "Write down one small moment from today worth keeping."
+    }
+  }
+]

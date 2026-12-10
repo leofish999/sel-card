@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f8f5ef">
+    <title>冬日流光 · Winter Glow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="wrap">
+        <header>
+            <div><small>WINTER GLOW</small>
+                <h1 id="siteTitle">冬日流光</h1>
+                <p id="subtitle"></p>
+            </div><select id="lang" aria-label="Language">
+                <option value="zh">繁體中文</option>
+                <option value="en">English</option>
+            </select>
+        </header>
+        <nav><button id="reflection"></button><button id="action"></button></nav>
+        <section class="stage"><button id="card" class="card" aria-label="翻牌"><span class="foot"
+                    id="category"></span><span class="symbol" id="symbol"></span>
+                <h2 id="title"></h2>
+                <div id="detail" class="detail"></div><span class="foot">✦ WINTER GLOW ✦</span>
+            </button>
+            <div class="actions"><button id="random"></button><button id="flip"></button></div>
+            <p class="hint" id="hint"></p>
+        </section>
+        <section>
+            <h3 id="browseTitle"></h3>
+            <div class="filters" id="filters"></div>
+            <div id="catalog" class="catalog"></div>
+        </section>
+        <footer id="footer"></footer>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
