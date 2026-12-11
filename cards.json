@@ -771,12 +771,12 @@
       "en": "When you first arrive in an unfamiliar environment, you worry about whether you will ever feel comfortable there. Then one day, as you return to the dorm and hear familiar greetings, you realize that this place has slowly begun to feel like home."
     },
     "question": {
-      "zh": "當「安心」出現時，我最需要的是什麼？",
-      "en": "When I feel security, what do I need most?"
+      "zh": "是什麼讓我感到被接納與支持？哪些人事物帶給我安全感？",
+      "en": "What makes me feel accepted and supported? Who or what gives me a sense of security?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有些地方，會在不知不覺間成為歸處。",
+      "en": "Some places quietly become somewhere we belong."
     }
   },
   {
@@ -793,20 +793,20 @@
       "en": "Contentment"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "對現況的肯定與充實感。",
+      "en": "Appreciation of the Present and a Sense of Fulfillment."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「滿足」。",
-      "en": "In classes, relationships, or dorm life, you may have felt contentment."
+      "zh": "忙了一個下午，終於完成原本計畫好的事情。雖然還有許多目標尚未實現，但看著今天的成果，心裡已經有一份小小的滿足。",
+      "en": "After a busy afternoon, you finally finish what you had planned to do. Although many of your goals remain unfulfilled, looking at what you’ve accomplished today brings you a quiet sense of contentment."
     },
     "question": {
-      "zh": "當「滿足」出現時，我最需要的是什麼？",
-      "en": "When I feel contentment, what do I need most?"
+      "zh": "今天有什麼事情讓我覺得已經足夠？我願意如何肯定自己的付出？",
+      "en": "What made me feel that I had enough today? How would I like to acknowledge my efforts?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有時候，剛剛好，就是最好的風景。",
+      "en": "Sometimes, what is just enough is the most beautiful thing of all."
     }
   },
   {
@@ -823,20 +823,20 @@
       "en": "Relaxation"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "身心壓力的暫時釋放。",
+      "en": "Temporary Relief from Physical and Mental Stress."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「放鬆」。",
-      "en": "In classes, relationships, or dorm life, you may have felt relaxation."
+      "zh": "交出最後一份期末報告，回到房間洗了個熱水澡。躺在床上時，才發現原本緊繃的肩膀，終於願意慢慢放下來。",
+      "en": "After submitting your final report of the semester, you return to your room and take a warm shower. As you lie down on your bed, you realize that your tense shoulders are finally beginning to relax."
     },
     "question": {
-      "zh": "當「放鬆」出現時，我最需要的是什麼？",
-      "en": "When I feel relaxation, what do I need most?"
+      "zh": "當我放鬆時，身體出現哪些變化？什麼方式能幫助我適度休息？",
+      "en": "What changes do I notice in my body when I relax? What helps me get the rest I need?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "讓緊繃的日子，也有柔軟的空隙。",
+      "en": "Even the most stressful days deserve gentle moments of rest."
     }
   },
   {
@@ -853,20 +853,20 @@
       "en": "Groundedness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "穩定感與對自身方向的信心。",
+      "en": "A Sense of Stability and Confidence in Your Direction."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「踏實」。",
-      "en": "In classes, relationships, or dorm life, you may have felt groundedness."
+      "zh": "開始學著安排自己的生活，按時上課、整理房間，也慢慢找到適合自己的節奏。雖然每天都有新的挑戰，心裡卻比以前安定許多。",
+      "en": "You begin learning how to organize your own life, attending classes on time, keeping your room tidy, and gradually finding a rhythm that works for you. Although each day brings new challenges, you feel more grounded than before."
     },
     "question": {
-      "zh": "當「踏實」出現時，我最需要的是什麼？",
-      "en": "When I feel groundedness, what do I need most?"
+      "zh": "最近有哪些小小的累積，讓我對自己更有信心？什麼事情使我感到穩定？",
+      "en": "What small steps have helped me become more confident recently? What gives me a sense of stability?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "一步一步走過的路，會慢慢長成依靠。",
+      "en": "Every small step you take helps build a foundation you can rely on."
     }
   },
   {
@@ -883,20 +883,20 @@
       "en": "Comfort"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "環境與身體的自在感。",
+      "en": "Physical Ease and Comfort in Your Surroundings"
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「舒適」。",
-      "en": "In classes, relationships, or dorm life, you may have felt comfort."
+      "zh": "下雨的午後，坐在熟悉的位置，披著柔軟的外套，手裡捧著一杯溫熱的飲料。窗外雨聲細細落下，今天終於可以不用趕時間。",
+      "en": "On a rainy afternoon, you sit in your favorite spot, wrapped in a soft jacket and holding a warm drink. Raindrops gently fall outside the window, and for once, there is no need to rush."
     },
     "question": {
-      "zh": "當「舒適」出現時，我最需要的是什麼？",
-      "en": "When I feel comfort, what do I need most?"
+      "zh": "什麼樣的感官經驗讓我感到舒適？我可以如何為自己創造一個自在的空間？",
+      "en": "What sensory experiences bring me comfort? How can I create a space where I feel at ease?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "生活的溫柔，有時藏在最細小的感官裡。",
+      "en": "Life’s gentleness is sometimes hidden in the smallest sensory details."
     }
   },
   {
@@ -913,20 +913,20 @@
       "en": "Gratitude"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "看見支持、善意與連結",
+      "en": "Recognizing Support, Kindness, and Connection."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「感激」。",
-      "en": "In classes, relationships, or dorm life, you may have felt gratitude."
+      "zh": "最近忙得不可開交，原本以為只能自己慢慢撐過去，卻收到朋友主動送來的一份晚餐。那份平凡的關心，讓整個夜晚都溫暖了起來。",
+      "en": "You’ve been incredibly busy lately and thought you would have to get through everything on your own. Then a friend unexpectedly brings you dinner. That simple act of kindness makes the entire evening feel warmer."
     },
     "question": {
-      "zh": "當「感激」出現時，我最需要的是什麼？",
-      "en": "When I feel gratitude, what do I need most?"
+      "zh": "最近有誰或什麼事情，讓我感受到善意？我想如何珍惜或回應這份心意？",
+      "en": "Who or what has made me feel cared for recently? How would I like to appreciate or respond to that kindness?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "被好好接住的時刻，會在心裡留下光。",
+      "en": "The moments when we feel truly supported leave a light within us."
     }
   },
   {
@@ -940,23 +940,23 @@
     "symbol": "〰",
     "title": {
       "zh": "釋然",
-      "en": "Relief"
+      "en": "Acceptance"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "放下牽掛與重新接納。",
+      "en": "Letting Go and Finding Acceptance."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「釋然」。",
-      "en": "In classes, relationships, or dorm life, you may have felt relief."
+      "zh": "曾經為一段漸行漸遠的友情難過很久。直到某天再次想起，才發現自己依然珍惜那些回憶，卻不再執著於一定要回到從前。",
+      "en": "You once spent a long time feeling sad about a friendship that had gradually drifted apart. Then one day, when you think about it again, you realize that you still cherish those memories but no longer feel the need to return to the way things were."
     },
     "question": {
-      "zh": "當「釋然」出現時，我最需要的是什麼？",
-      "en": "When I feel relief, what do I need most?"
+      "zh": "我正在慢慢放下什麼？這段經歷讓我對自己有了哪些新的理解？",
+      "en": "What am I gradually learning to let go of? What new understanding of myself has this experience brought me?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有些告別，不是遺忘，而是終於能溫柔地想起。",
+      "en": "Some goodbyes are not about forgetting, but about finally being able to remember with tenderness."
     }
   },
   {
