@@ -231,12 +231,12 @@
       "en": "You watch a friend receive an opportunity you’ve always dreamed of. You are genuinely happy for them, yet you also feel a little ache inside. Sometimes, celebrating someone else’s success can remind you of your own unfulfilled wishes."
     },
     "question": {
-      "zh": "當「嫉羨」出現時，我最需要的是什麼？",
-      "en": "When I feel envy, what do I need most?"
+      "zh": "我在別人身上看見了什麼渴望？那份渴望對我而言，代表什麼？",
+      "en": "What longing do I recognize in myself when I look at others? What does that longing mean to me?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "別人的光，也可能照見自己的願望。",
+      "en": "Someone else’s light may also illuminate your own wishes."
     }
   },
   {
@@ -253,20 +253,20 @@
       "en": "Excitement"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "強烈的愉悅與活力。",
+      "en": "Intense Joy and Energy."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「興奮」。",
-      "en": "In classes, relationships, or dorm life, you may have felt excitement."
+      "zh": "收到期待已久的錄取通知，忍不住反覆確認訊息。明明只是坐在椅子上，心裡卻像有無數煙火同時綻放。",
+      "en": "You receive the acceptance notice you’ve been waiting for and can’t help reading it over and over again. Although you are simply sitting in a chair, it feels as though countless fireworks are bursting inside you."
     },
     "question": {
-      "zh": "當「興奮」出現時，我最需要的是什麼？",
-      "en": "When I feel excitement, what do I need most?"
+      "zh": "這件事為什麼讓我如此開心？我最想與誰分享這份喜悅？",
+      "en": "Why does this make me so happy? Who would I most like to share this joy with?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有些喜悅，盛大得像一場煙火。",
+      "en": "Some moments of joy are as spectacular as fireworks."
     }
   },
   {
@@ -283,20 +283,20 @@
       "en": "Anticipation"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "對未來的正向想像。",
+      "en": "Positive Expectations for the Future."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「期待」。",
-      "en": "In classes, relationships, or dorm life, you may have felt anticipation."
+      "zh": "行事曆上圈起了即將到來的旅行。每天忙完課業，總忍不住再看一眼日期，想像那天會遇見什麼風景。",
+      "en": "You’ve circled the date of an upcoming trip on your calendar. Each day, after finishing your schoolwork, you can’t help looking at the date again and imagining the sights you will discover."
     },
     "question": {
-      "zh": "當「期待」出現時，我最需要的是什麼？",
-      "en": "When I feel anticipation, what do I need most?"
+      "zh": "我正在期待什麼？這份期待反映了我心裡哪些願望？",
+      "en": "What am I looking forward to? What inner wishes does this anticipation reflect?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "尚未抵達的風景，也能照亮今天。",
+      "en": "Even the places you have yet to reach can brighten your day."
     }
   },
   {
