@@ -193,20 +193,20 @@
       "en": "Feeling Wronged"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "被誤解與未被公平對待。",
+      "en": "Being Misunderstood and Treated Unfairly."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「委屈」。",
-      "en": "In classes, relationships, or dorm life, you may have felt feeling wronged."
+      "zh": "明明已經盡力完成自己的工作，卻因為一場誤會受到責備。想開口解釋，又怕說得越多，反而越沒有人願意相信。",
+      "en": "You’ve done your best to complete your work, yet you are blamed because of a misunderstanding. You want to explain yourself, but you worry that the more you say, the less willing others will be to believe you."
     },
     "question": {
-      "zh": "當「委屈」出現時，我最需要的是什麼？",
-      "en": "When I feel feeling wronged, what do I need most?"
+      "zh": "我最希望別人理解我的哪一部分？有什麼話是我還沒機會說出口的？",
+      "en": "What do I most wish others understood about me? What have I not yet had the chance to say?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "沒說出口的話，也值得被聽見。",
+      "en": "Even the words left unspoken deserve to be heard."
     }
   },
   {
@@ -223,12 +223,12 @@
       "en": "Envy"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "比較、自我期待與渴望。",
+      "en": "Comparison, Personal Expectations, and Longing."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「嫉羨」。",
-      "en": "In classes, relationships, or dorm life, you may have felt envy."
+      "zh": "看著朋友獲得自己一直嚮往的機會，真心替對方開心，心裡卻也泛起一點酸楚。原來祝福別人的同時，也會想起自己的遺憾。",
+      "en": "You watch a friend receive an opportunity you’ve always dreamed of. You are genuinely happy for them, yet you also feel a little ache inside. Sometimes, celebrating someone else’s success can remind you of your own unfulfilled wishes."
     },
     "question": {
       "zh": "當「嫉羨」出現時，我最需要的是什麼？",
