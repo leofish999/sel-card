@@ -313,20 +313,20 @@
       "en": "Joy"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "輕快而活潑的快樂。",
+      "en": "Lighthearted and Lively Joy."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「雀躍」。",
-      "en": "In classes, relationships, or dorm life, you may have felt joy."
+      "zh": "原本只是平凡的一天，卻突然收到朋友邀請一起吃飯的訊息。走在熟悉的校園裡，連腳步都不自覺輕快了起來。",
+      "en": "What seemed like an ordinary day suddenly brightens when a friend invites you out for a meal. As you walk through the familiar university grounds, you notice that even your steps feel lighter."
     },
     "question": {
-      "zh": "當「雀躍」出現時，我最需要的是什麼？",
-      "en": "When I feel joy, what do I need most?"
+      "zh": "今天有什麼小事讓我感到快樂？我願意如何收藏這份心情？",
+      "en": "What little things brought me joy today? How would I like to hold on to this feeling?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "小小的歡喜，也能讓日子發光。",
+      "en": "Even the smallest joys can make an ordinary day shine."
     }
   },
   {
@@ -343,20 +343,20 @@
       "en": "Pride"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "對自身努力與能力的肯定。",
+      "en": "Recognition of Your Own Efforts and Abilities."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「自豪」。",
-      "en": "In classes, relationships, or dorm life, you may have felt pride."
+      "zh": "第一次獨立完成一項困難的任務，雖然過程中跌跌撞撞，但回頭看著成果，終於能對自己說一句：「我做到了。」",
+      "en": "For the first time, you complete a difficult task on your own. Although there were struggles along the way, looking back at what you’ve accomplished, you can finally say to yourself, “I did it.”"
     },
     "question": {
-      "zh": "當「自豪」出現時，我最需要的是什麼？",
-      "en": "When I feel pride, what do I need most?"
+      "zh": "我最想肯定自己哪一部分的努力？這段經驗讓我發現自己具備什麼能力？",
+      "en": "Which of my efforts would I most like to acknowledge? What abilities have I discovered in myself through this experience?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "走過的路，終會成為自己的光。",
+      "en": "The path you’ve traveled will become a light of your own."
     }
   },
   {
@@ -373,20 +373,20 @@
       "en": "Encouragement"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "重新獲得動力與信心。",
+      "en": "Renewed Motivation and Confidence."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「振奮」。",
+      "zh": "原本對未來有些迷惘，卻在一場講座裡聽見某個故事。回宿舍的路上，腦海裡開始浮現好多想嘗試的事情。",
       "en": "In classes, relationships, or dorm life, you may have felt encouragement."
     },
     "question": {
-      "zh": "當「振奮」出現時，我最需要的是什麼？",
-      "en": "When I feel encouragement, what do I need most?"
+      "zh": "是什麼重新點燃了我的動力？我想把這份力量帶往哪個方向？",
+      "en": "What has reignited my motivation? Where would I like to direct this renewed energy?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有些光，會讓人重新想起遠方。",
+      "en": "Some lights remind us of the possibilities that lie ahead."
     }
   },
   {
@@ -403,20 +403,20 @@
       "en": "Curiosity"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "探索未知與學習的渴望。",
+      "en": "The Desire to Explore and Learn."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「好奇」。",
-      "en": "In classes, relationships, or dorm life, you may have felt curiosity."
+      "zh": "和來自不同國家的同學聊天，才發現原來同一件事情可以有完全不同的理解。那些從沒想過的答案，讓我忍不住想知道更多。",
+      "en": "While chatting with students from different countries, you discover that the same thing can be understood in completely different ways. These perspectives you’ve never considered before make you eager to learn more."
     },
     "question": {
-      "zh": "當「好奇」出現時，我最需要的是什麼？",
-      "en": "When I feel curiosity, what do I need most?"
+      "zh": "最近有什麼事情引起我的好奇？我願意為這份好奇踏出哪一步？",
+      "en": "What has sparked my curiosity recently? What step am I willing to take to explore it?."
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "每一個為什麼，都是世界打開的門。",
+      "en": "Every “why” opens a door to the world."
     }
   },
   {
