@@ -133,20 +133,20 @@
       "en": "Panic"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "突發事件與失去掌控感。",
+      "en": "Unexpected Events and a Loss of Control."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「慌張」。",
-      "en": "In classes, relationships, or dorm life, you may have felt panic."
+      "zh": "原本安排好的事情突然出了差錯，訊息一封接著一封跳出來。腦袋像被按下暫停鍵，一時之間不知道該從哪裡開始。",
+      "en": "Something you had carefully planned suddenly goes wrong, and messages keep popping up one after another. It feels as though someone has pressed the pause button in your mind, leaving you unsure where to begin."
     },
     "question": {
-      "zh": "當「慌張」出現時，我最需要的是什麼？",
-      "en": "When I feel panic, what do I need most?"
+      "zh": "眼前最需要處理的是哪一件事？我可以向誰尋求協助？",
+      "en": "What needs my attention first? Who can I turn for help?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "不必一次走完所有的路。",
+      "en": "You don’t have to travel the whole road at once."
     }
   },
   {
@@ -163,20 +163,20 @@
       "en": "Frustration"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "努力與結果的落差。",
+      "en": "The Gap Between Effort and Results."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「挫折」。",
-      "en": "In classes, relationships, or dorm life, you may have felt frustration."
+      "zh": "為了這次考試，已經犧牲好幾個晚上的休息，成績卻仍不如預期。看著試卷，忽然覺得那些努力好像都沒有留下痕跡。",
+      "en": "You’ve sacrificed several evenings of rest to prepare for this exam, yet your grade still falls short of your expectations. Looking at your exam paper, you suddenly feel as though all your hard work has left no trace."
     },
     "question": {
-      "zh": "當「挫折」出現時，我最需要的是什麼？",
-      "en": "When I feel frustration, what do I need most?"
+      "zh": "這次結果讓我最失望的是什麼？除了結果，我還看見自己做過哪些努力？",
+      "en": "What disappoints me most about this outcome? Beyond the result itself, what efforts can I recognize in myself?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "努力的痕跡，不只留在結果裡。",
+      "en": "The traces of your efforts are not found in the results alone."
     }
   },
   {
