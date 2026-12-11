@@ -730,23 +730,23 @@
     "symbol": "〰",
     "title": {
       "zh": "平靜",
-      "en": "Calm"
+      "en": "Calmness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "心緒穩定與內在安定。",
+      "en": "Emotional Balance and Inner Peace."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「平靜」。",
-      "en": "In classes, relationships, or dorm life, you may have felt calm."
+      "zh": "傍晚走過校園，風輕輕吹動樹梢。今天沒有特別開心，也沒有什麼煩惱，只是看著天空慢慢變色，覺得這樣的片刻就很好。",
+      "en": "As you walk through the university grounds in the evening, a gentle breeze moves through the treetops. Nothing particularly exciting or troubling has happened today. You simply watch the sky slowly change color and feel that this moment is enough."
     },
     "question": {
-      "zh": "當「平靜」出現時，我最需要的是什麼？",
-      "en": "When I feel calm, what do I need most?"
+      "zh": "什麼樣的環境或時刻，能讓我的心慢慢安靜下來？我現在感受到什麼？",
+      "en": "What kinds of places or moments help my mind gradually become quiet? What am I feeling right now?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "不必每一刻都閃耀，安靜也有自己的光。",
+      "en": "Not every moment needs to shine brightly. Quiet moments have a light of their own."
     }
   },
   {
@@ -760,15 +760,15 @@
     "symbol": "〰",
     "title": {
       "zh": "安心",
-      "en": "Security"
+      "en": "A Sense of Security"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "安全感、信任與被支持。",
+      "en": "Safety, Trust, and a Sense of Support."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「安心」。",
-      "en": "In classes, relationships, or dorm life, you may have felt security."
+      "zh": "剛到陌生的環境時，總擔心自己不習慣。直到某天回到宿舍，聽見熟悉的招呼聲，才發現這個地方已經慢慢有了家的模樣。",
+      "en": "When you first arrive in an unfamiliar environment, you worry about whether you will ever feel comfortable there. Then one day, as you return to the dorm and hear familiar greetings, you realize that this place has slowly begun to feel like home."
     },
     "question": {
       "zh": "當「安心」出現時，我最需要的是什麼？",
