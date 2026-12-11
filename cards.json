@@ -981,16 +981,16 @@
       "en": "If you need a little room right now, try this gentle practice."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "剛才的呼吸，讓我注意到身體有哪些變化？現在的我，最需要什麼？
+      "en": "What changes did I notice in my body as I breathed? What do I need most right now?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "一呼一吸之間，也有容納自己的空間。",
+      "en": "Between each breath, there is space to simply be yourself."
     },
     "steps": {
       "zh": "慢慢吸氣、吐氣三次，感受呼吸的節奏。",
-      "en": "Breathe in and out slowly three times. Notice the rhythm."
+      "en": "Slowly breathe in and out three times, noticing the rhythm of your breathing."
     }
   },
   {
@@ -1004,7 +1004,7 @@
     "symbol": "◌",
     "title": {
       "zh": "五感拾光",
-      "en": "Five Senses"
+      "en": "Finding Light Through the Five Senses"
     },
     "front": {
       "zh": "從一件小事開始，溫柔地照顧自己。",
@@ -1015,12 +1015,12 @@
       "en": "If you need a little room right now, try this gentle practice."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "當注意力回到周圍，我發現了哪些原本沒有留意的細節？哪一種感官經驗讓我覺得舒服？",
+      "en": "As I bring my attention back to my surroundings, what details do I notice that I had overlooked before? Which sensory experience brings me comfort?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "當思緒走得太遠，讓感官帶你回到此刻。",
+      "en": "When your thoughts wander too far, let your senses guide you back to the present."
     },
     "steps": {
       "zh": "找出你看見、聽見、觸碰到的事物，回到當下。",
