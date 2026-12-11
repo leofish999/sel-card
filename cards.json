@@ -493,20 +493,20 @@
       "en": "Sadness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "面對傷心與情感失落。",
+      "en": "Coping with Heartache and Emotional Loss."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「難過」。",
-      "en": "In classes, relationships, or dorm life, you may have felt sadness."
+      "zh": "和重要的人通完電話，明明說好了下次再見，掛斷後卻還是捨不得。窗外的夜色慢慢深了，心裡也跟著安靜下來。",
+      "en": "You finish a phone call with someone important to you. Even though you’ve agreed to see each other again, it is still hard to say goodbye. As the night outside your window grows darker, your heart grows quiet, too."
     },
     "question": {
-      "zh": "當「難過」出現時，我最需要的是什麼？",
-      "en": "When I feel sadness, what do I need most?"
+      "zh": "是什麼讓我感到難過？這份難過背後，有什麼是我十分珍惜的？",
+      "en": "What is making me feel sad? Behind this sadness, what is it that I deeply cherish?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "會讓人難過的，往往也是曾經珍惜的。",
+      "en": "What brings us sadness is often something we have cherished."
     }
   },
   {
@@ -523,20 +523,20 @@
       "en": "Loneliness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "渴望陪伴與情感連結。",
+      "en": "The Longing for Companionship and Emotional Connection."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「孤單」。",
-      "en": "In classes, relationships, or dorm life, you may have felt loneliness."
+      "zh": "宿舍走廊傳來朋友們的笑聲，手機裡也有不少聯絡人，卻不知道此刻能找誰說說心裡的話。原來熱鬧與孤單，有時只隔著一扇門。",
+      "en": "You hear friends laughing in the dorm hallway, and your phone is filled with contacts, yet you don’t know who you can talk to about what is on your mind. Sometimes, laughter and loneliness are separated by nothing more than a door."
     },
     "question": {
-      "zh": "當「孤單」出現時，我最需要的是什麼？",
-      "en": "When I feel loneliness, what do I need most?"
+      "zh": "我現在渴望的是有人陪伴，還是有人真正理解我？我希望建立什麼樣的連結？",
+      "en": "Am I longing for companionship, or for someone who truly understands me? What kind of connection would I like to build?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "身在人群之中，也可能想念一份懂得。",
+      "en": "Even in a crowd, we may long to be understood."
     }
   },
   {
