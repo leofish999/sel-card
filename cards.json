@@ -553,20 +553,20 @@
       "en": "Disappointment"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "期待未能實現的落差。",
+      "en": "The Pain of Unfulfilled Expectations."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「失落」。",
-      "en": "In classes, relationships, or dorm life, you may have felt disappointment."
+      "zh": "期待許久的交換計畫沒有錄取。看著早已整理好的資料，才發現自己曾經多麼認真地想像那段還沒開始的旅程。",
+      "en": "You find out that you haven’t been accepted into the exchange program you’ve been looking forward to. Looking at the documents you carefully prepared, you realize how vividly you once imagined a journey that never began."
     },
     "question": {
-      "zh": "當「失落」出現時，我最需要的是什麼？",
-      "en": "When I feel disappointment, what do I need most?"
+      "zh": "這次落空的期待，對我而言代表什麼？我最捨不得的是哪一部分？",
+      "en": "What does this unfulfilled expectation mean to me? What part of it is hardest to let go of?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "未曾抵達的遠方，也曾是真實的嚮往。",
+      "en": "Even a destination never reached was once a dream deeply cherished."
     }
   },
   {
@@ -583,20 +583,20 @@
       "en": "Powerlessness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "感覺缺乏影響與改變的能力。",
+      "en": "Feeling Unable to Influence or Change Things."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「無力」。",
-      "en": "In classes, relationships, or dorm life, you may have felt powerlessness."
+      "zh": "想改善分組合作的問題，試著溝通了好幾次，事情卻依然沒有改變。最後只是坐在書桌前，覺得自己好像什麼也做不了。",
+      "en": "You’ve tried several times to communicate with your group members and improve the way you work together, yet nothing seems to change. In the end, you simply sit at your desk, feeling as though there is nothing more you can do."
     },
     "question": {
-      "zh": "當「無力」出現時，我最需要的是什麼？",
-      "en": "When I feel powerlessness, what do I need most?"
+      "zh": "哪些事情超出了我的控制？在有限的選擇裡，我還能為自己做些什麼？",
+      "en": "What is beyond my control? Within the choices available to me, what can I still do for myself?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "有些事情難以改變，不代表你的努力毫無意義。",
+      "en": "Just because something is difficult to change doesn’t mean your efforts are meaningless."
     }
   },
   {
@@ -613,20 +613,20 @@
       "en": "Exhaustion"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "身心能量消耗與休息需求。",
+      "en": "Physical and Mental Exhaustion and the Need for Rest."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「疲憊」。",
-      "en": "In classes, relationships, or dorm life, you may have felt exhaustion."
+      "zh": "白天上課、晚上打工，回到宿舍時已經很晚。書桌上的待辦事項還沒完成，卻連打開電腦的力氣都快沒有了。",
+      "en": "You attend classes during the day and work in the evening. By the time you return to the dorm, it is already late. Your to-do list remains unfinished, but you barely have enough energy to open your laptop."
     },
     "question": {
-      "zh": "當「疲憊」出現時，我最需要的是什麼？",
-      "en": "When I feel exhaustion, what do I need most?"
+      "zh": "我最近把力氣花在了哪些地方？現在的我，需要哪一種休息？",
+      "en": "Where have I been spending my energy lately? What kind of rest do I need right now?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "停下腳步，不代表放棄前行。",
+      "en": "Taking a break doesn’t mean giving up on moving forward."
     }
   },
   {
@@ -643,20 +643,20 @@
       "en": "Discouragement"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "反覆受挫後的信心下降。",
+      "en": "Loss of Confidence After Repeated Setbacks."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「沮喪」。",
-      "en": "In classes, relationships, or dorm life, you may have felt discouragement."
+      "zh": "同一個問題已經練習了好多次，卻還是沒有進步。原本滿懷信心地開始，現在連再次嘗試，都需要鼓起勇氣。",
+      "en": "You’ve practiced the same problem many times, yet you still see no improvement. You began with confidence, but now even trying again takes courage."
     },
     "question": {
-      "zh": "當「沮喪」出現時，我最需要的是什麼？",
-      "en": "When I feel discouragement, what do I need most?"
+      "zh": "是什麼讓我逐漸失去信心？此刻我需要鼓勵、協助，還是調整目標？",
+      "en": "What has gradually weakened my confidence? Do I need encouragement, support, or a change in my goals right now?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "走得慢的日子，也仍然走在路上。",
+      "en": "Even on the days you move slowly, you are still moving forward."
     }
   },
   {
@@ -673,20 +673,20 @@
       "en": "Emptiness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "缺乏充實感與意義感。",
+      "en": "A Lack of Fulfillment and Meaning."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「空虛」。",
-      "en": "In classes, relationships, or dorm life, you may have felt emptiness."
+      "zh": "期末考終於結束，原本期待能好好放鬆，卻在突然空下來的日子裡，不知道該做些什麼。忙碌退去後，心裡反而留下了一片空白。",
+      "en": "Final exams are finally over, and you thought you would enjoy some time to relax. Yet now that your days are suddenly free, you don’t know what to do. When the busyness fades, it leaves an unexpected emptiness inside you."
     },
     "question": {
-      "zh": "當「空虛」出現時，我最需要的是什麼？",
-      "en": "When I feel emptiness, what do I need most?"
+      "zh": "當生活暫時安靜下來，我最想念的是什麼？什麼事情曾讓我感到充實？",
+      "en": "When life becomes quiet, what do I miss the most? What used to bring me a sense of fulfillment?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "空白的日子，也可以慢慢長出新的風景。",
+      "en": "Even empty days can gradually grow into something beautiful."
     }
   },
   {
@@ -703,20 +703,20 @@
       "en": "Helplessness"
     },
     "front": {
-      "zh": "此刻的感受，值得被看見。",
-      "en": "This feeling deserves to be noticed."
+      "zh": "面對困難時缺乏支持與方向。",
+      "en": "A Lack of Support and Direction in Difficult Times."
     },
     "scenario": {
-      "zh": "也許在課業、人際或宿舍生活中，你曾感受到「無助」。",
-      "en": "In classes, relationships, or dorm life, you may have felt helplessness."
+      "zh": "第一次獨自在陌生的城市生活，遇到問題時不知道該找誰，也不確定自己能不能說清楚。望著手機上的聯絡名單，卻遲遲沒有按下通話鍵。",
+      "en": "Living alone in an unfamiliar city for the first time, you don’t know who to turn to when problems arise. You are not even sure whether you can explain what is happening. You stare at the contact list on your phone, unable to bring yourself to make a call."
     },
     "question": {
-      "zh": "當「無助」出現時，我最需要的是什麼？",
-      "en": "When I feel helplessness, what do I need most?"
+      "zh": "現在最讓我困難的是什麼？有沒有一個人或一項資源，能陪我處理眼前的問題？",
+      "en": "What is the most difficult thing for me right now? Is there someone I can turn to or a resource that could help me through this?"
     },
     "closing": {
-      "zh": "不必急著改變，先陪自己待一會兒。",
-      "en": "You do not have to change it right away. Stay with yourself for a moment."
+      "zh": "需要幫忙的時候，不必獨自撐起整片天空。",
+      "en": "When you need help, you don’t have to hold up the whole sky alone."
     }
   },
   {
