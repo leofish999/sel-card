@@ -977,8 +977,8 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "明明已經準備很久，站上臺前卻突然心跳加快，腦袋裡不斷冒出「如果表現不好怎麼辦？」也許現在不需要再多想一遍答案，而是先留一點空間給自己的呼吸。",
+      "en": "Even though you’ve spent a long time preparing, your heart suddenly starts racing just before you go on stage. The same thought keeps running through your mind: “What if I don’t do well?”Perhaps what you need right now is not to go over your answers again, but to give yourself a little room to breathe."
     },
     "question": {
       "zh": "剛才的呼吸，讓我注意到身體有哪些變化？現在的我，最需要什麼？",
@@ -1011,8 +1011,8 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "一整天的訊息、課業與人際互動，讓腦袋像同時開了好多個視窗。明明坐在房間裡，思緒卻停不下來。試著把注意力交還給眼前的世界。",
+      "en": "After a whole day of messages, schoolwork, and social interactions, your mind feels as though it has too many tabs open at once. Even though you are sitting in your room, your thoughts refuse to slow down.Try bringing your attention back to the world around you."
     },
     "question": {
       "zh": "當注意力回到周圍，我發現了哪些原本沒有留意的細節？哪一種感官經驗讓我覺得舒服？",
@@ -1045,8 +1045,8 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "連續幾天趕報告，總覺得自己還能再撐一下。直到某個晚上，才發現肩膀緊繃、眼睛痠澀，連吃飯都變得匆忙。",
+      "en": "After several days of rushing to finish reports, you keep telling yourself that you can push through a little longer. Then one evening, you realize that your shoulders are tense, your eyes are sore, and even your meals have become rushed."
     },
     "question": {
       "zh": "我的身體正在傳遞什麼訊息？最近是否忽略了某一項基本需求？",
@@ -1079,8 +1079,8 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "手機訊息不斷跳出、報告還沒寫完，朋友又傳來新的邀約。每件事情似乎都很急，卻不知道應該先處理哪一件。或許可以先不做決定，讓自己短暫停靠。",
+      "en": "Messages keep popping up on your phone, your report is still unfinished, and a friend has just sent you another invitation. Everything seems urgent, yet you don’t know what to deal with first.Perhaps you can put your decisions aside for a moment and allow yourself to pause."
     },
     "question": {
       "zh": "當我允許自己暫停，最先浮現的是哪一個需要？下一步是否可以更簡單一些？",
@@ -1113,20 +1113,20 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "今天明明沒有發生什麼大事，卻一直覺得心裡悶悶的。朋友問起怎麼了，你只能回答：「不知道，就是心情不好。」也許這份感受，需要一個更貼近自己的名字。",
+      "en": "Nothing particularly significant has happened today, yet you’ve been feeling a heaviness inside. When a friend asks what is wrong, all you can say is, “I don’t know. I’m just not feeling great.”Perhaps this feeling needs a name that better reflects what you are experiencing."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "當我為感受命名時，是否發現它其實不只一種？哪一個詞最貼近現在的我？",
+      "en": "As I name my feelings, do I discover that I am experiencing more than one emotion? Which word best describes how I feel right now?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "每一份感受，都值得擁有自己的名字。",
+      "en": "Every feeling deserves a name of its own."
     },
     "steps": {
       "zh": "試著用一個詞為此刻的心情命名。",
-      "en": "Choose one word to name how you feel right now."
+      "en": "Try using one word to name how you are feeling right now."
     }
   },
   {
