@@ -1372,7 +1372,7 @@
     "type": "action",
     "group": {
       "zh": "踏浪",
-      "en": "Take a Step"
+      "en": "Riding the Waves"
     },
     "tone": "#D6B268",
     "symbol": "✧",
@@ -1393,12 +1393,12 @@
       "en": "When I change my surroundings, how do my mood or thoughts change? What kinds of environments help me feel at ease?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "換一個角度，或許就能遇見不同的風景。",
+      "en": "A change in perspective may reveal a whole new view."
     },
     "steps": {
       "zh": "走到窗邊或戶外，觀察一處新的風景。",
-      "en": "Look outside or step outdoors. Notice something new in the scenery."
+      "en": "Go to a window or step outside, and take a moment to notice a different view."
     }
   },
   {
@@ -1406,7 +1406,7 @@
     "type": "action",
     "group": {
       "zh": "踏浪",
-      "en": "Take a Step"
+      "en": "Riding the Waves"
     },
     "tone": "#D6B268",
     "symbol": "✧",
@@ -1419,20 +1419,20 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "考試、報告、社團活動接連而來，待辦事項越寫越長。看著滿滿的清單，反而不知道該從哪裡開始。或許今天不需要完成所有事情，只需要找到第一步。",
+      "en": "Exams, reports, and student club activities keep coming, and your to-do list grows longer and longer. Looking at everything you need to do, you find yourself unsure where to begin.Perhaps you don’t need to finish everything today. You only need to find your first step."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "什麼事情讓我覺得難以開始？如果不要求一次完成，我願意先做哪一小步？",
+      "en": "What am I finding difficult to start? If I don’t have to finish everything at once, what small step am I willing to take first?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "不必一步抵達遠方，先走一步，也是在前進。",
+      "en": "You don’t have to reach your destination in a single step. Taking one step is already moving forward."
     },
     "steps": {
       "zh": "選一件五分鐘內能完成的小事，專心做完。",
-      "en": "Choose one task you can finish in five minutes. Focus on that one thing."
+      "en": "Choose one small task you can complete within five minutes, and give it your full attention until it is done."
     }
   },
   {
@@ -1440,7 +1440,7 @@
     "type": "action",
     "group": {
       "zh": "踏浪",
-      "en": "Take a Step"
+      "en": "Riding the Waves"
     },
     "tone": "#D6B268",
     "symbol": "✧",
@@ -1453,20 +1453,20 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "每天的行程排得滿滿的，連休息時都忍不住想著還有哪些事情沒有完成。好不容易有一段空檔，卻因為什麼都沒做而感到不安。也許休息本身，就值得被安排進生活。",
+      "en": "Your daily schedule is packed, and even when you are resting, you can’t help thinking about everything you haven’t finished. When you finally have some free time, you feel uneasy about doing nothing.Perhaps rest itself deserves a place in your daily life."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "我是否習慣用忙碌衡量自己的價值？如果不需要有任何成果，我想怎麼照顧自己？",
+      "en": "Am I used to measuring my worth by how busy I am? If I didn’t need to accomplish anything, how would I choose to care for myself?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "留白不是空缺，而是讓生活有呼吸的地方。",
+      "en": "Unfilled space is not emptiness. It gives life room to breathe."
     },
     "steps": {
       "zh": "允許自己暫時不安排下一件事。",
-      "en": "Give yourself permission not to plan the next thing yet."
+      "en": "Allow yourself a moment without planning what comes next."
     }
   },
   {
@@ -1474,7 +1474,7 @@
     "type": "action",
     "group": {
       "zh": "踏浪",
-      "en": "Take a Step"
+      "en": "Riding the Waves"
     },
     "tone": "#D6B268",
     "symbol": "✧",
@@ -1487,20 +1487,20 @@
       "en": "Start small. Care for yourself gently."
     },
     "scenario": {
-      "zh": "如果此刻需要一點空間，可以試試這個方法。",
-      "en": "If you need a little room right now, try this gentle practice."
+      "zh": "今天過得不算順利。上課遲到了、報告被退回修改，還在路上遇到一場突如其來的大雨。但回到宿舍時，室友替你留了一盞燈。一天可以有許多不順利，也可以同時存在一點溫柔。",
+      "en": "Today hasn’t gone particularly well. You were late for class, your report was returned for revision, and you got caught in a sudden downpour.But when you returned to the dorm, you found that your roommate had left a light on for you.A day can hold many difficulties and still have a little kindness in it."
     },
     "question": {
-      "zh": "做完之後，我的身體或心情有什麼變化？",
-      "en": "What, if anything, changed in my body or mood afterward?"
+      "zh": "今天有哪些微小的時刻值得我珍惜？當生活不盡如意時，我希望如何陪伴自己？",
+      "en": "What small moments from today are worth cherishing? When life doesn’t go as I hoped, how would I like to be there for myself?"
     },
     "closing": {
-      "zh": "照顧自己，不只有一種方法。",
-      "en": "There is more than one way to care for yourself."
+      "zh": "不必整片天空放晴，也能收藏一點點光。",
+      "en": "The whole sky doesn’t have to clear for you to hold on to a little light."
     },
     "steps": {
       "zh": "記錄今天一件值得珍惜的小小瞬間。",
-      "en": "Write down one small moment from today worth keeping."
+      "en": "Write down one small moment from today that is worth cherishing."
     }
   }
 ]
